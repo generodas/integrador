@@ -1,0 +1,166 @@
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don mochi | Hamburguesas • Panchos </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        .hero {
+            background-image: linear-gradient(rgba(235, 11, 11, 0.75), rgba(0,0,0,0.75)), 
+                url('https://source.unsplash.com/1600x900/?burger,hotdog,lemonade');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- HEADER -->
+    <header class="bg-red-600 text-white py-5 sticky top-0 shadow-lg z-50">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-fire-flame-curved text-4xl"></i>
+                <h1 class="text-3xl font-bold">DON MOCHI</h1>
+            </div>
+            <nav class="hidden md:flex gap-8 text-lg">
+                <a href="#inicio" class="hover:text-yellow-300">Inicio</a>
+                <a href="#menu" class="hover:text-yellow-300">Menú</a>
+                <a href="#horarios" class="hover:text-yellow-300">Horarios</a>
+                <a href="#contacto" class="hover:text-yellow-300">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero h-screen flex items-center text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-5xl md:text-6xl font-bold mb-4">HAMBURGUESAS & LOMITOS </h2>
+            <p class="text-2xl mb-8">EL MEJOR SABOR EN PY</p>
+            <a href="#menu" class="inline-block bg-white hover:bg-red-600 text-black font-bold text-xl px-10 py-4 rounded-full transition">Nuestro menú
+            </a>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-red-600 mb-6">Bienvenidos a Don MOCHI</h2>
+                    <p class="text-lg text-gray-700 leading-relaxed">
+                        Somos una hamburguesería, Lomiteria donde combinamos lo mejor de dos mundos. 
+                        Hamburguesas jugosas, Lomitos gigantes y refrescos bien fríos.
+                    </p>
+                    <p class="text-lg text-gray-700 leading-relaxed mt-4">
+                        Calidad, sabor paraguayo y atención familiar desde 2024.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-16 bg-red-50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-red-600">Nuestro Menú</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:-translate-y-2 transition">
+                    <i class="fa-solid fa-burger text-6xl text-red-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">HAMBURGUESAS</h3>
+                    <p class="text-gray-600">Clásica, Doble Carne, BBQ Bacon, Cheese y más</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:-translate-y-2 transition">
+                    <i class="fa-solid fa-hotdog text-6xl text-orange-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">LOMITOS</h3>
+                    <p class="text-gray-600">Gigantes, completos, con todo y salsas caseras</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg text-center hover:-translate-y-2 transition">
+                    <i class="fa-solid fa-glass-water text-6xl text-yellow-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-2">GASEOSAS</h3>
+                    <p class="text-gray-600">Cosa Cola, Sprite, Pul, Fantas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HORARIOS -->
+    <section id="horarios" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-10 text-red-600">Horarios de Atención</h2>
+            
+            <div class="max-w-md mx-auto bg-gray-100 rounded-3xl p-10 shadow">
+                <div class="space-y-5 text-left text-lg">
+                    <div class="flex justify-between border-b pb-4">
+                        <span>Lunes a Jueves</span>
+                        <span class="font-semibold">11:00 - 22:30</span>
+                    </div>
+                    <div class="flex justify-between border-b pb-4">
+                        <span>Viernes y Sábados</span>
+                        <span class="font-semibold">11:00 - 00:00</span>
+                    </div>
+                    <div class="flex justify-between">
+                        <span>Domingos y feriados</span>
+                        <span class="font-semibold">11:00 - 22:00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="py-16 bg-red-600 text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12">¡Vení a visitarnos!</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="space-y-8">
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-location-dot text-3xl mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-xl">Av. Republica Argentina</p>
+                            <p class="text-red-200">Lambare, Paraguay</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-phone text-3xl mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-xl">(0994)272179</p>
+                            <p class="text-red-200">WhatsApp: (0994)272179</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i class="fa-solid fa-envelope text-3xl mt-1"></i>
+                        <div>
+                            <p class="font-semibold text-xl">contacto@donmochi.com.py</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6">Seguinos en</h3>
+                    <div class="flex gap-8 text-5xl">
+                        <a href="#" class="hover:text-YELLOW-300"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="hover:text-yellow-300"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="hover:text-yellow-300"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <a href="#" class="mt-10 block text-center bg-white text-red-600 font-bold py-5 rounded-2xl text-xl hover:bg-gray-100 hover:text-black transition">
+                        Pedir por WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-8 text-center">
+        <p class="text-lg">© 2026 Don Mochi - Hamburguesería • Lomiteria </p>
+        <p class="text-sm mt-2 text-gray-400">¡DISFRUTA!</p>
+    </footer>
+
+</body>
+</html>
+</html>

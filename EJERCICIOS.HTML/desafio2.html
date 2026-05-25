@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mochis noticias | Noticias de Tecnología</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://source.unsplash.com/1600x900/?technology,futuristic');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <header class="bg-red-600 text-white sticky top-0 z-50 shadow">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <h1 class="text-3xl font-bold tracking-tight">MOCHIS<span class="text-black">NOTICIAS</span></h1>
+            </div>
+            <nav class="flex gap-8 text-sm font-medium">
+                <a href="#" class="hover:text-cyan-400 transition">Inicio</a>
+                <a href="#" class="hover:text-cyan-400 transition">Móviles</a>
+                <a href="#" class="hover:text-cyan-400 transition">Ciencia</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-bg h-[500px] flex items-center text-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="max-w-2xl">
+                <span class="bg-red-600 text-black text-xs font-bold px-4 py-2 rounded-full">ÚLTIMA HORA</span>
+                <h2 class="text-5xl font-bold mt-6 leading-tight">
+                    Grok 4 ya está aquí: xAI lanza su IA más poderosa
+                </h2>
+                <p class="mt-4 text-lg">El nuevo modelo de Elon Musk promete superar a GPT-4o y Claude 3.5 en razonamiento y velocidad.</p>
+                <p class="text-sm mt-8 opacity-75">21 de mayo de 2026</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="max-w-6xl mx-auto px-6 py-12">
+
+        <h2 class="text-3xl font-bold mb-10 flex items-center gap-3">
+            <i class="fa-solid fa-newspaper text-red-500"></i>
+            Últimas Noticias
+        </h2>
+
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl transition">
+                <img src="https://source.unsplash.com/800x500/?ai,robot" 
+                alt="Inteligencia Artificial" class="w-full h-52 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between text-xs text-gray-500 mb-3">
+                        <span class="font-medium text-red-600">IA</span>
+                        <span>21 mayo 2026</span>
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight mb-3">
+                        OpenAI presenta nuevo modelo con capacidades multimodales en tiempo real
+                    </h3>
+                    <p class="text-gray-600 text-sm line-clamp-3">
+                        La compañía liderada por Sam Altman sorprende con un avance que permite conversaciones fluidas con video y audio.
+                    </p>
+                    <a href="#" class="text-red-500 text-sm font-medium mt-4 inline-block hover:underline">
+                        Leer más →
+                    </a>
+                </div>
+            </article>
+
+            <article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl transition">
+                <img src="https://source.unsplash.com/800x500/?smartphone,apple"
+                alt="iPhone 18" class="w-full h-52 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between text-xs text-gray-500 mb-3">
+                        <span class="font-medium text-red-500">Móviles</span>
+                        <span>20 mayo 2026</span>
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight mb-3">
+                        Apple anuncia iPhone 18 con procesador A20 y mayor integración con IA
+                    </h3>
+                    <p class="text-gray-600 text-sm line-clamp-3">
+                        La nueva generación del iPhone promete revolucionar la experiencia del usuario con funciones impulsadas por inteligencia artificial.
+                    </p>
+                    <a href="#" class="text-red-500 text-sm font-medium mt-4 inline-block hover:underline">
+                        Leer más →
+                    </a>
+                </div>
+            </article>
+
+            <article class="bg-white rounded-2xl overflow-hidden shadow hover:shadow-xl transition">
+                <img src="https://source.unsplash.com/800x500/?quantum,chip" 
+                alt="Computación Cuántica" class="w-full h-52 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between text-xs text-gray-500 mb-3">
+                        <span class="font-medium text-red-500">Hardware</span>
+                        <span>19 mayo 2026</span>
+                    </div>
+                    <h3 class="font-bold text-xl leading-tight mb-3">
+                        IBM logra un avance histórico en computación cuántica con 1.500 qubits
+                    </h3>
+                    <p class="text-gray-600 text-sm line-clamp-3">
+                        La empresa norteamericana presenta su nuevo procesador cuántico que podría resolver problemas imposibles para las computadoras clásicas.
+                    </p>
+                    <a href="#" class="text-red-500 text-sm font-medium mt-4 inline-block hover:underline">
+                        Leer más →
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-3">
+                    <h2 class="text-2xl font-bold">MOCHIS<span class="text-red-500">NOTICIAS</span></h2>
+                </div>
+                
+                <p class="text-gray-400 text-sm">
+                    © 2026 MOCHIS NOTICIAS • Portal de noticias tecnológicas
+                </p>
+                
+                <div class="flex gap-6 text-xl">
+                    <i class="fa-brands fa-x-twitter hover:text-cyan-400 cursor-pointer"></i>
+                    <i class="fa-brands fa-linkedin hover:text-cyan-400 cursor-pointer"></i>
+                    <i class="fa-brands fa-youtube hover:text-cyan-400 cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

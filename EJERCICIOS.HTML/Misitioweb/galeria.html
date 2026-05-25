@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Galería de Imágenes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298, #6a9ed8); /* Fondo con color */
+            min-height: 100vh;
+            padding: 20px;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 3rem;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: all 0.4s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.08);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.12);
+        }
+
+        .gallery-item .info {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.85));
+            color: white;
+            padding: 20px 15px;
+            transform: translateY(100%);
+            transition: 0.4s;
+        }
+
+        .gallery-item:hover .info {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <h1>🌟 Mi Galería de Imágenes</h1>
+
+    <div class="gallery" id="gallery">
+        <!-- Las imágenes se agregan aquí -->
+    </div>
+</body>
+<head>
+    <body>
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/yo1.jp.jpeg" alt="yo de bebe" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery1.jp.jpeg" alt="22 años" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery2.jp.jpeg" alt="en mi trabajo" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery5.jp.jpeg" alt="mi grupo de siempre" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery7.jp.jpeg" alt=" grupo" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery3.jp.jpeg" alt="diciembre" width="400">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery4.jp.jpeg" alt="..." width="400">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery8.jp.jpeg" alt="mis abuelos" width="400">  
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery10.jp.jpeg" alt="mi mama" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery11.jp.jpeg" alt="mi abue y mis tios" width="200">
+        <img src="/plantilla/chillaid/EJERCICIOS.HTML/Misitioweb/fotos/galery12.jp.jpeg" alt="mis tios" width="400">
+    </body>
+</head>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STRANGER THINGS - Hawkins, Indiana</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            font-family: 'Arial', sans-serif;  
+            line-height: 1.7;
+            font-size: 1.1rem;
+        }
+
+        header {
+            background: linear-gradient(to right, #8B0000, #000000);
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px solid #FF0000;
+        }
+
+        .title {
+            font-size: 3.8rem;
+            color: #FF0000;
+            text-shadow: 5px 5px 0 #000;
+            letter-spacing: 6px;
+            font-family: 'Press Start 2P', system-ui; /* Título mantiene estilo retro */
+        }
+
+        .hero {
+            height: 520px;
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1616588587683-4d6f3d5c8c4d?q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #ffffff;
+            text-shadow: 6px 6px 0 #8B0000;
+            font-family: 'Press Start 2P', system-ui;
+        }
+
+        section {
+            padding: 60px 8%;
+        }
+
+        h2 {
+            color: #FF0000;
+            border-bottom: 4px solid #FF0000;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            font-family: 'Press Start 2P', system-ui;
+        }
+
+        .characters-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+        }
+
+        .character-card {
+            background-color: #1a1a1a;
+            border: 3px solid #FF0000;
+            padding: 15px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .character-card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px #FF0000;
+        }
+
+        .character-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border: 3px solid #ffffff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            background-color: #1a1a1a;
+        }
+
+        th, td {
+            padding: 16px;
+            text-align: left;
+            border: 2px solid #FF0000;
+            font-family: 'Arial', sans-serif;
+        }
+
+        th {
+            background-color: #8B0000;
+            color: white;
+        }
+
+        .opinion {
+            background-color: #1a1a1a;
+            padding: 40px;
+            border: 4px solid #FF0000;
+            font-style: italic;
+            margin: 20px 0;
+        }
+
+        footer {
+            background-color: #000;
+            text-align: center;
+            padding: 35px;
+            border-top: 5px solid #FF0000;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="title">STRANGER THINGS</h1>
+        <p style="color:#ccc; font-size:1.1rem;">Hawkins • Indiana • 1983 - 1986</p>
+    </header>
+
+    <div class="hero">
+        <h1>EL OTRO LADO TE LLAMA</h1>
+    </div>
+
+    <section id="historia">
+        <h2>HISTORIA BREVE</h2>
+        <p>
+            <strong>Stranger Things</strong> es una serie de ciencia ficción y terror creada por los hermanos Duffer. 
+            Ambientada en la pequeña ciudad de Hawkins, Indiana, durante los años 80, sigue a un grupo de jóvenes que 
+            investigan la misteriosa desaparición de su amigo Will Byers.
+        </p>
+        <p>
+            Descubren experimentos secretos del gobierno, una niña con poderes sobrenaturales llamada Eleven y un 
+            peligroso mundo paralelo conocido como <strong>El Otro Lado (Upside Down)</strong>. La serie es un homenaje 
+            a los clásicos de los 80 como E.T., Los Goonies y las novelas de Stephen King.
+        </p>
+    </section>
+
+    <section id="personajes">
+        <h2>PERSONAJES PRINCIPALES</h2>
+        <div class="characters-grid">
+            <div class="character-card">
+                <img src="/imagenes/eleven.jp.jpeg" alt="Eleven">
+                <h3>Eleven (Jane Hopper)</h3>
+                <p><strong>Poder:</strong> Telequinesia</p>
+                <p>Niña con poderes extraordinarios escapada del laboratorio.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/mike wheeler.jp.jpeg" alt="Mike">
+                <h3>Mike Wheeler</h3>
+                <p>Líder del grupo y enamorado de Eleven.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/Dustin.jp.jpeg" alt="Dustin">
+                <h3>Dustin Henderson</h3>
+                <p>Inteligente, gracioso y amante de la ciencia.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/lucas.jp.jpeg" alt="Lucas">
+                <h3>Lucas Sinclair</h3>
+                <p>Valiente y escéptico del grupo.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/max.jp.jpeg" alt="Max">
+                <h3>Max mayfield</h3>
+                <p>Valiente y escéptico del grupo.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/will.jp.jpeg" alt="will">
+                <h3>will byers</h3>
+                <p>Valiente y escéptico del grupo.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/hopper.jp.jpeg" alt="Hopper">
+                <h3>Jim Hopper</h3>
+                <p>Jefe de policía de Hawkins.</p>
+            </div>
+
+            <div class="character-card">
+                <img src="/imagenes/joyce.jp.jpeg" alt="Joyce">
+                <h3>Joyce Byers</h3>
+                <p>Madre protectora de Will.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tabla">
+        <h2>TABLA DE PERSONAJES</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Personaje</th>
+                    <th>Actor / Actriz</th>
+                    <th>Rol</th>
+                    <th>Característica Principal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Eleven</td>
+                    <td>Millie Bobby Brown</td>
+                    <td>Protagonista</td>
+                    <td>Poderes telequinéticos</td>
+                </tr>
+                <tr>
+                    <td>Mike Wheeler</td>
+                    <td>Finn Wolfhard</td>
+                    <td>Líder del grupo</td>
+                    <td>Lealtad y valentía</td>
+                </tr>
+                <tr>
+                    <td>Dustin Henderson</td>
+                    <td>Gaten Matarazzo</td>
+                    <td>Alivio cómico</td>
+                    <td>Inteligencia y humor</td>
+                </tr>
+                <tr>
+                    <td>Lucas Sinclair</td>
+                    <td>Caleb McLaughlin</td>
+                    <td>Guerrero</td>
+                    <td>Prudencia</td>
+                </tr>
+                <tr>
+                    <td>Will Byers</td>
+                    <td>Noah Schnapp</td>
+                    <td>La víctima</td>
+                    <td>Conexión con el Otro Lado</td>
+                </tr>
+                <tr>
+                    <td>Jim Hopper</td>
+                    <td>David Harbour</td>
+                    <td>Jefe de Policía</td>
+                    <td>Protector y figura paterna</td>
+                </tr>
+                <tr>
+                    <td>Joyce Byers</td>
+                    <td>Winona Ryder</td>
+                    <td>Madre de Will</td>
+                    <td>Determinación inquebrantable</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="opinion">
+        <h2>MI OPINIÓN PERSONAL</h2>
+        <div class="opinion">
+            <p>
+                <strong>Stranger Things</strong> es una de las mejores series de la última década. 
+                Consigue mezclar perfectamente nostalgia ochentera, terror, amistad y emoción.
+            </p>
+            <p>
+                Personalmente es una serie que me gusta demasiado, una serie que me atrapo de todas las maneras posibles. Lo que más me gusta es el excelente desarrollo de los personajes y la atmósfera 
+                que crea en cada una de sus temporadas.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 •  Stranger Things</p>
+    </footer>
+
+</body>
+</html>

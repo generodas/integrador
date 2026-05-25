@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hosting y Dominios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), 
+                        url('https://source.unsplash.com/1600x900/?server,technology');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <header class="bg-emerald-600 text-white py-6 shadow">
+        <div class="max-w-6xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-globe text-4xl"></i>
+                <h1 class="text-3xl font-bold">Hosting & Dominios</h1>
+            </div>
+            <nav class="hidden md:flex gap-8 text-lg">
+                <a href="#basico" class="hover:text-indigo-200">Conceptos</a>
+                <a href="#precios" class="hover:text-indigo-200">Precios</a>
+                <a href="#empresas" class="hover:text-indigo-200">Empresas</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="basico" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-emerald-600">¿Qué es un Dominio y un Hosting?</h2>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-gradient-to-br from-indigo-50 to-white border border-indigo-100 rounded-3xl p-10">
+                    <div class="flex items-center gap-5 mb-8">
+                        <div class="w-20 h-20 bg-indigo-100 rounded-2xl flex items-center justify-center text-4xl">🔗</div>
+                        <h3 class="text-3xl font-bold">¿Qué es un Dominio?</h3>
+                    </div>
+                    <p class="text-lg text-gray-700">
+                        Es la dirección de tu página web en internet como: <strong>donmochi.com.py</strong>
+                    </p>
+                    <ul class="mt-8 space-y-4">
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Nombre único y fácil de recordar</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Se renueva generalmente cada año</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Funciona como tu "dirección postal" digital</li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-emerald-50 to-white border border-emerald-100 rounded-3xl p-10">
+                    <div class="flex items-center gap-5 mb-8">
+                        <div class="w-20 h-20 bg-emerald-100 rounded-2xl flex items-center justify-center text-4xl">🖥️</div>
+                        <h3 class="text-3xl font-bold">¿Qué es un Hosting?</h3>
+                    </div>
+                    <p class="text-lg text-gray-700">
+                        Es el espacio físico ( el servidor) donde se almacenan todos los archivos de tu página web para que esté visible las 24 horas en internet.
+                    </p>
+                    <ul class="mt-8 space-y-4">
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Almacenamiento de archivos e imágenes</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Correos corporativos (@tudominio.com)</li>
+                        <li class="flex gap-3"><i class="fa-solid fa-check text-green-600 mt-1"></i> Velocidad, seguridad y respaldo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="precios" class="py-20 bg-gray-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-12 text-emerald-600">¿Cuánto cuesta aproximadamente? (2026)</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-center">
+                    <h3 class="font-bold text-2xl mb-6">Dominio</h3>
+                    <div class="space-y-4 text-left">
+                        <div class="flex justify-between"><span>.com</span><span class="font-semibold">US$ 10 – 18 /año</span></div>
+                        <div class="flex justify-between"><span>.com.py</span><span class="font-semibold">Gs. 150.000 – 250.000 /año</span></div>
+                        <div class="flex justify-between"><span>.net / .org</span><span class="font-semibold">US$ 12 – 20 /año</span></div>
+                    </div>
+                    <p class="text-sm text-gray-500 mt-8">Primer año suele ser más barato o gratis con hosting</p>
+                </div>
+    </section>
+
+    <section id="empresas" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-emerald-600">Empresas Recomendadas 2026</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="border rounded-3xl p-8 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold mb-2">Hostinger</h3>
+                    <p class="text-emerald-600 font-semibold">Mejor relación precio-calidad</p>
+                    <p class="text-sm mt-4">Muy barato, rápido y con servidores en Latinoamérica. Ideal para principiantes.</p>
+                </div>
+                
+                <div class="border rounded-3xl p-8 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold mb-2">SiteGround</h3>
+                    <p class="text-emerald-600 font-semibold">Alta calidad y soporte excelente</p>
+                    <p class="text-sm mt-4">Más caro pero muy estable y rápido.</p>
+                </div>
+                
+                <div class="border rounded-3xl p-8 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold mb-2">GoDaddy</h3>
+                    <p class="text-emerald-600 font-semibold">La más conocida</p>
+                    <p class="text-sm mt-4">Fácil de usar y buena para comprar dominios.</p>
+                </div>
+                
+                <div class="border rounded-3xl p-8 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold mb-2">DonWeb / WNPower</h3>
+                    <p class="text-emerald-600 font-semibold">Muy recomendadas en Latam</p>
+                </div>
+                
+                <div class="border rounded-3xl p-8 hover:shadow-xl transition">
+                    <h3 class="text-2xl font-bold mb-2">Locales en Paraguay</h3>
+                    <p class="text-emerald-600 font-semibold">MaxDominios, DylanHost, Nuthost, HostingParaguay</p>
+                    <p class="text-sm mt-4">Soporte en español, pagos en guaraníes y mejor velocidad local.</p>
+                </div>
+            </div>
+        </div>
+
+</body>
+</html>
